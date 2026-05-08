@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 800" role="img" aria-labelledby="title desc">
+  <title id="title">MacBook Pro</title>
+  <desc id="desc">Silver laptop with navy display.</desc>
+  <rect width="640" height="800" fill="#f8f9fa"/>
+  <ellipse cx="320" cy="620" rx="230" ry="48" fill="#10195e" opacity="0.12"/>
+  <rect x="118" y="164" width="404" height="286" rx="24" fill="#151a36"/>
+  <rect x="138" y="188" width="364" height="238" rx="8" fill="#1a237e"/>
+  <path d="M138 426h364l80 64c11 9 5 27-9 27H67c-14 0-20-18-9-27l80-64z" fill="#dfe5ef"/>
+  <path d="M199 450h242l31 24H168l31-24z" fill="#f8fbff"/>
+  <circle cx="443" cy="246" r="43" fill="#b61722"/>
+</svg>

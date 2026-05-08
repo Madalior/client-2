@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lapcareit Services | Premium Laptop & Tablet Sales & Service</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#1a237e', // Navy Blue from Card
+                        secondary: '#b61722', // Red from Card
+                        surface: '#ffffff',
+                        'surface-variant': '#f8f9fa',
+                        outline: '#e0e0e0'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @keyframes shimmer {
+            0% { background-position: -200% 0; }
+            100% { background-position: 200% 0; }
+        }
+        .shimmer-text {
+            background: linear-gradient(90deg, #b61722 0%, #ff5e62 50%, #b61722 100%);
+            background-size: 200% auto;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: shimmer 4s linear infinite;
+        }
+        .navbar-custom {
+            backdrop-filter: blur(12px);
+            background: rgba(255, 255, 255, 0.8);
+        }
+        .reveal {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: all 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .btn-primary {
+            @apply bg-primary text-white px-8 py-3 rounded-none hover:bg-secondary transition-all active:scale-95 uppercase tracking-widest text-xs font-bold;
+        }
+    </style>
+</head>
+<body class="bg-surface text-primary font-sans">
+
+    <!-- Announcement Bar -->
+    <div class="bg-primary text-white py-2 text-center text-[10px] uppercase tracking-[0.2em] font-bold">
+        Certified Apple & Windows Specialist | Free Diagnostics Available
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar-custom sticky top-0 w-full z-50 border-b border-outline/50">
+        <div class="max-w-7xl mx-auto px-6 h-16 lg:h-20 flex justify-between items-center">
+            <!-- Logo -->
+            <a href="index.html" class="flex items-baseline group">
+                <span class="text-2xl lg:text-3xl font-black lowercase tracking-tighter text-primary group-hover:text-secondary transition-colors">lapcareit</span>
+                <span class="w-1.5 h-1.5 bg-secondary rounded-full ml-1 mb-1"></span>
+            </a>
+
+            <!-- Desktop Menu -->
+            <div class="hidden lg:flex items-center gap-10">
+                <a href="index.html" class="text-xs uppercase tracking-widest font-bold border-b-2 border-primary pb-1">Home</a>
+                <a href="products.html" class="text-xs uppercase tracking-widest font-bold hover:text-secondary transition-colors">Products</a>
+                <a href="repairs.html" class="text-xs uppercase tracking-widest font-bold hover:text-secondary transition-colors">Repairs</a>
+                <a href="contact.html" class="text-xs uppercase tracking-widest font-bold hover:text-secondary transition-colors">Contact</a>
+            </div>
+
+            <!-- Contact Info -->
+            <div class="flex items-center gap-6">
+                <div class="hidden sm:flex items-center gap-2">
+                    <span class="material-symbols-outlined text-secondary text-lg">call</span>
+                    <span class="text-xs font-bold tracking-widest">+91 99403 05711</span>
+                </div>
+                <button class="lg:hidden p-2" onclick="document.getElementById('mobile-menu').classList.toggle('hidden')">
+                    <span class="material-symbols-outlined text-2xl">menu</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div id="mobile-menu" class="hidden fixed top-[65px] left-0 right-0 bottom-0 z-[60] bg-white p-8 animate-in fade-in slide-in-from-top duration-300 border-t border-outline/50">
+        <div class="flex flex-col gap-8 text-center pt-8">
+            <a href="index.html" class="text-base font-bold uppercase tracking-widest border-b border-outline pb-4">Home</a>
+            <a href="products.html" class="text-base font-bold uppercase tracking-widest border-b border-outline pb-4">Products</a>
+            <a href="repairs.html" class="text-base font-bold uppercase tracking-widest border-b border-outline pb-4">Repairs</a>
+            <a href="contact.html" class="text-base font-bold uppercase tracking-widest border-b border-outline pb-4">Contact</a>
+        </div>
+        <div class="mt-20 text-center">
+            <p class="text-xs text-outline mb-4">GOT A QUESTION?</p>
+            <a href="tel:+919940305711" class="text-xl font-bold">+91 99403 05711</a>
+        </div>
+    </div>
+
+    <main>
+        <!-- Hero Section (Exact Furnish Style) -->
+        <section class="relative bg-surface-variant pt-32 lg:pt-48 pb-20 lg:pb-32 overflow-hidden">
+            <div class="max-w-7xl mx-auto px-6 text-center">
+                <!-- Text Above Image -->
+                <div class="space-y-4 mb-12 lg:mb-20">
+                    <h1 class="text-secondary font-serif italic text-2xl lg:text-4xl reveal">%15 New Arrival</h1>
+                    <h2 class="text-5xl lg:text-9xl font-bold leading-[0.9] reveal" style="transition-delay: 100ms;">
+                        Expertly Crafted <br> Tech Performance.
+                    </h2>
+                </div>
+
+                <!-- Centered Image with Navigation -->
+                <div class="relative flex items-center justify-center mb-8 lg:mb-12">
+                    <!-- Left Arrow -->
+                    <button class="absolute left-0 lg:left-20 w-12 h-12 flex items-center justify-center hover:scale-110 transition-transform reveal">
+                        <span class="material-symbols-outlined text-5xl">west</span>
+                    </button>
+
+                    <!-- Main Image (High Reliability Shot) -->
+                    <div class="max-w-xl lg:max-w-2xl h-[150px] sm:h-[200px] lg:h-[260px] mx-auto overflow-hidden reveal" style="transition-delay: 200ms;">
+                        <img src="assets/images/premium-laptop-real.jpg" 
+                             alt="Premium laptop on white background" 
+                             class="w-full h-full object-cover object-bottom drop-shadow-[0_28px_28px_rgba(0,0,0,0.08)]">
+                    </div>
+
+                    <!-- Right Arrow -->
+                    <button class="absolute right-0 lg:right-20 w-12 h-12 flex items-center justify-center hover:scale-110 transition-transform reveal">
+                        <span class="material-symbols-outlined text-5xl">east</span>
+                    </button>
+                </div>
+
+                <!-- Text Below Image -->
+                <div class="space-y-6 reveal" style="transition-delay: 300ms;">
+                    <p class="text-on-surface-variant text-sm lg:text-xl max-w-3xl mx-auto leading-relaxed">
+                        Experience the ultimate engineering precision of the new M3 series. <br class="hidden lg:block"> Designed for the elite who demand nothing but perfection.
+                    </p>
+                    <div class="text-3xl lg:text-5xl font-bold text-primary tracking-tighter">$1,299.00</div>
+                    <div class="pt-6">
+                        <a href="products.html" class="btn-primary inline-block">View Full Collection</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Collections / New Arrivals -->
+        <section class="py-20 lg:py-32">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="flex flex-col md:flex-row md:items-center justify-between mb-12 lg:mb-20 gap-8 border-b border-outline/30 pb-10">
+                    <div class="max-w-xl">
+                        <h2 class="text-3xl lg:text-5xl font-bold mb-4">Our Handpicked Collection</h2>
+                        <p class="text-on-surface-variant text-sm lg:text-base">We bridge the gap between luxury and utility. Our selection features the highest tier of computing hardware from Apple, Dell, and Microsoft.</p>
+                    </div>
+                    <a href="products.html" class="text-xs font-bold uppercase tracking-[0.2em] border-b-2 border-primary pb-1 hover:text-secondary hover:border-secondary transition-all whitespace-nowrap">View All Products</a>
+                </div>
+
+                <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 lg:gap-8">
+                    <!-- Product 1 -->
+                    <div class="group cursor-pointer reveal">
+                        <div class="aspect-[4/5] bg-surface-variant overflow-hidden mb-6 relative">
+                            <img src="assets/images/premium-laptop-real.jpg" 
+                                 alt="MacBook Pro" 
+                                 class="w-full h-full object-contain p-4 group-hover:scale-105 transition-transform duration-700">
+                            <div class="absolute top-4 left-4 bg-primary text-white text-[10px] px-3 py-1 font-bold uppercase">New</div>
+                        </div>
+                        <div class="text-center">
+                            <h3 class="text-sm font-bold uppercase tracking-wider mb-1">MacBook Pro 14"</h3>
+                            <div class="text-secondary font-serif italic text-lg">$1,599.00</div>
+                        </div>
+                    </div>
+                    <!-- Product 2 -->
+                    <div class="group cursor-pointer reveal" style="transition-delay: 100ms;">
+                        <div class="aspect-[4/5] bg-surface-variant overflow-hidden mb-6 relative">
+                            <img src="assets/images/dell-laptop-real.jpg" 
+                                 alt="Surface Pro" 
+                                 class="w-full h-full object-contain p-4 group-hover:scale-105 transition-transform duration-700">
+                        </div>
+                        <div class="text-center">
+                            <h3 class="text-sm font-bold uppercase tracking-wider mb-1">Surface Pro 9</h3>
+                            <div class="text-secondary font-serif italic text-lg">$999.00</div>
+                        </div>
+                    </div>
+                    <!-- Product 3 -->
+                    <div class="group cursor-pointer reveal" style="transition-delay: 200ms;">
+                        <div class="aspect-[4/5] bg-surface-variant overflow-hidden mb-6 relative">
+                            <img src="assets/images/surface-laptop-real.jpg" 
+                                 alt="Dell XPS" 
+                                 class="w-full h-full object-contain p-4 group-hover:scale-105 transition-transform duration-700">
+                        </div>
+                        <div class="text-center">
+                            <h3 class="text-sm font-bold uppercase tracking-wider mb-1">Dell XPS 13</h3>
+                            <div class="text-secondary font-serif italic text-lg">$1,299.00</div>
+                        </div>
+                    </div>
+                    <!-- Product 4 -->
+                    <div class="group cursor-pointer reveal" style="transition-delay: 300ms;">
+                        <div class="aspect-[4/5] bg-surface-variant overflow-hidden mb-6 relative">
+                            <img src="assets/images/ipad-real.jpg" 
+                                 alt="iPad Pro" 
+                                 class="w-full h-full object-contain p-4 group-hover:scale-105 transition-transform duration-700">
+                        </div>
+                        <div class="text-center">
+                            <h3 class="text-sm font-bold uppercase tracking-wider mb-1">iPad Pro 12.9"</h3>
+                            <div class="text-secondary font-serif italic text-lg">$1,099.00</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Service Section (Testimonial-style Background) -->
+        <section class="relative py-32 bg-fixed bg-center bg-cover flex items-center" 
+                 style="background-image: url('assets/images/service-lab.svg');">
+            <div class="absolute inset-0 bg-primary/40 backdrop-blur-sm"></div>
+            <div class="max-w-4xl mx-auto px-6 relative z-10 text-center text-white">
+                <div class="bg-white text-primary p-12 lg:p-20 shadow-2xl reveal">
+                    <p class="font-serif italic text-xl lg:text-3xl leading-relaxed mb-10">
+                        "At Lapcareit, we don't just fix computers; we restore your productivity. Our 15+ years of engineering excellence ensures that every device leaving our center is in clinic-perfect condition."
+                    </p>
+                    <div>
+                        <h4 class="text-lg font-bold uppercase tracking-widest mb-1">Gopinath T</h4>
+                        <p class="text-xs text-outline uppercase font-bold tracking-widest">Director, Lapcareit Services</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Service Features -->
+        <section class="py-20 lg:py-32 bg-surface-variant">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="grid md:grid-cols-3 gap-12 text-center">
+                    <div class="reveal">
+                        <span class="material-symbols-outlined text-secondary text-5xl mb-6">engineering</span>
+                        <h3 class="text-lg font-bold uppercase tracking-widest mb-4">Certified Repair</h3>
+                        <p class="text-sm text-on-surface-variant leading-relaxed">Specialized technicians for Apple logic boards and complex hardware issues.</p>
+                    </div>
+                    <div class="reveal" style="transition-delay: 100ms;">
+                        <span class="material-symbols-outlined text-secondary text-5xl mb-6">verified_user</span>
+                        <h3 class="text-lg font-bold uppercase tracking-widest mb-4">Genuine Parts</h3>
+                        <p class="text-sm text-on-surface-variant leading-relaxed">We exclusively use manufacturer-certified components for all sales and service.</p>
+                    </div>
+                    <div class="reveal" style="transition-delay: 200ms;">
+                        <span class="material-symbols-outlined text-secondary text-5xl mb-6">schedule</span>
+                        <h3 class="text-lg font-bold uppercase tracking-widest mb-4">Same-Day Service</h3>
+                        <p class="text-sm text-on-surface-variant leading-relaxed">Most repairs are completed within 4 hours at our Thousand Light HQ.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter -->
+        <section class="py-20 lg:py-32">
+            <div class="max-w-3xl mx-auto px-6 text-center">
+                <h2 class="text-4xl lg:text-6xl font-bold mb-8">Join the Elite Club</h2>
+                <p class="text-on-surface-variant mb-12">Receive exclusive updates on refurbished inventory and priority service slots.</p>
+                <form class="flex flex-col sm:flex-row gap-4">
+                    <input type="email" placeholder="Your Email Address" class="flex-grow px-6 py-4 border border-outline focus:ring-0 focus:border-primary outline-none text-sm">
+                    <button type="submit" class="btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-primary text-white pt-20 pb-10">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid lg:grid-cols-2 gap-20 mb-20">
+                <div class="space-y-10">
+                    <a href="#" class="flex flex-col leading-none">
+                        <span class="text-xs uppercase tracking-[0.3em] font-bold text-outline">LAPCAREIT</span>
+                        <span class="text-4xl font-serif font-bold italic tracking-tighter">Services</span>
+                    </a>
+                    <h2 class="text-4xl lg:text-7xl font-bold leading-tight">Elevating Tech Care <br> Across Chennai.</h2>
+                </div>
+                <div class="flex flex-col justify-between items-start lg:items-end">
+                    <div class="flex gap-4">
+                        <a href="#" class="w-12 h-12 rounded-full border border-outline flex items-center justify-center hover:bg-secondary hover:border-secondary transition-all">
+                            <i class="bi bi-facebook"></i>
+                        </a>
+                        <a href="#" class="w-12 h-12 rounded-full border border-outline flex items-center justify-center hover:bg-secondary hover:border-secondary transition-all">
+                            <i class="bi bi-instagram"></i>
+                        </a>
+                        <a href="#" class="w-12 h-12 rounded-full border border-outline flex items-center justify-center hover:bg-secondary hover:border-secondary transition-all">
+                            <i class="bi bi-linkedin"></i>
+                        </a>
+                    </div>
+                    <div class="mt-12 lg:mt-0 text-left lg:text-right space-y-2">
+                        <p class="text-xs text-outline uppercase tracking-widest">Inquiries</p>
+                        <a href="mailto:lapcareitservices@gmail.com" class="text-2xl lg:text-4xl font-light hover:text-secondary transition-colors">lapcareitservices@gmail.com</a>
+                    </div>
+                </div>
+            </div>
+
+            <hr class="border-outline/20 mb-10">
+
+            <div class="grid md:grid-cols-3 gap-12 mb-20">
+                <div>
+                    <h4 class="text-xs uppercase tracking-widest font-bold mb-6">HQ Address</h4>
+                    <p class="text-outline text-sm leading-relaxed">
+                        #199, Anna Salai, Thousand Light,<br>
+                        Chennai - 600 006.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="text-xs uppercase tracking-widest font-bold mb-6">Contact</h4>
+                    <p class="text-outline text-sm leading-relaxed">
+                        Tel: 044-4210 5711 / 42765710<br>
+                        Mob: +91 99403 05711 / 92821 01111
+                    </p>
+                </div>
+                <div class="flex md:justify-end gap-10">
+                    <div class="flex flex-col gap-2">
+                        <h4 class="text-xs uppercase tracking-widest font-bold mb-4">Quick Links</h4>
+                        <a href="index.html" class="text-sm text-outline hover:text-white transition-colors">Home</a>
+                        <a href="products.html" class="text-sm text-outline hover:text-white transition-colors">Products</a>
+                        <a href="repairs.html" class="text-sm text-outline hover:text-white transition-colors">Repairs</a>
+                        <a href="contact.html" class="text-sm text-outline hover:text-white transition-colors">Contact</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flex flex-col md:flex-row justify-between items-center gap-6 pt-10 border-t border-outline/10 text-[10px] text-outline uppercase tracking-widest">
+                <p>&copy; 2024 Lapcareit Services. All Rights Reserved.</p>
+                <div class="flex gap-8">
+                    <a href="#" class="hover:text-white transition-colors">Privacy Policy</a>
+                    <a href="#" class="hover:text-white transition-colors">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Intersection Observer for reveal animations
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+    </script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 800" role="img" aria-labelledby="title desc">
+  <title id="title">Dell XPS</title>
+  <desc id="desc">Compact performance laptop with red highlight.</desc>
+  <rect width="640" height="800" fill="#f8f9fa"/>
+  <ellipse cx="320" cy="617" rx="230" ry="42" fill="#10195e" opacity="0.12"/>
+  <path d="M148 180h344c25 0 45 20 45 45v263H103V225c0-25 20-45 45-45z" fill="#0e1331"/>
+  <path d="M129 211h382v254H129z" fill="#1a237e"/>
+  <path d="M102 488h436l78 60c11 8 5 25-9 25H33c-14 0-20-17-9-25l78-60z" fill="#c9d2e4"/>
+  <path d="M240 526h160" stroke="#ffffff" stroke-width="10" stroke-linecap="round" opacity="0.8"/>
+  <path d="M170 276h130" stroke="#ffffff" stroke-width="18" stroke-linecap="round"/>
+  <path d="M170 328h230" stroke="#ffffff" stroke-width="18" stroke-linecap="round" opacity="0.45"/>
+  <rect x="412" y="256" width="62" height="62" rx="14" fill="#b61722"/>
+</svg>

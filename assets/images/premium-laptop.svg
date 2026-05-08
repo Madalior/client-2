@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">Premium laptop</title>
+  <desc id="desc">A premium open laptop with a deep blue screen and red accent light.</desc>
+  <defs>
+    <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2437a4"/>
+      <stop offset="0.55" stop-color="#111a63"/>
+      <stop offset="1" stop-color="#070b2b"/>
+    </linearGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f5f7fb"/>
+      <stop offset="0.5" stop-color="#cfd6e6"/>
+      <stop offset="1" stop-color="#8d99ae"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="32" stdDeviation="30" flood-color="#0b123f" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="720" fill="#f8f9fa"/>
+  <g filter="url(#shadow)">
+    <path d="M308 108h584c29 0 52 23 52 52v364H256V160c0-29 23-52 52-52z" fill="#111735"/>
+    <path d="M302 126h596c16 0 29 13 29 29v349H273V155c0-16 13-29 29-29z" fill="url(#screen)"/>
+    <path d="M256 524h688l102 68c15 10 8 34-10 34H164c-18 0-25-24-10-34l102-68z" fill="url(#body)"/>
+    <path d="M372 548h456l38 26H334l38-26z" fill="#e8edf6"/>
+    <path d="M528 585h144c8 0 14 6 14 14v3H514v-3c0-8 6-14 14-14z" fill="#aab4c6"/>
+  </g>
+  <circle cx="792" cy="209" r="74" fill="#b61722" opacity="0.88"/>
+  <circle cx="792" cy="209" r="34" fill="#ffffff" opacity="0.92"/>
+  <path d="M356 220h288" stroke="#ffffff" stroke-width="18" stroke-linecap="round" opacity="0.92"/>
+  <path d="M356 274h206" stroke="#ffffff" stroke-width="18" stroke-linecap="round" opacity="0.6"/>
+  <path d="M356 328h376" stroke="#ffffff" stroke-width="18" stroke-linecap="round" opacity="0.35"/>
+</svg>

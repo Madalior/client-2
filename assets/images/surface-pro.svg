@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 800" role="img" aria-labelledby="title desc">
+  <title id="title">Surface Pro</title>
+  <desc id="desc">Tablet with keyboard cover and stylus.</desc>
+  <rect width="640" height="800" fill="#f8f9fa"/>
+  <ellipse cx="320" cy="636" rx="220" ry="46" fill="#10195e" opacity="0.12"/>
+  <rect x="165" y="122" width="310" height="430" rx="28" fill="#111735"/>
+  <rect x="190" y="156" width="260" height="344" rx="10" fill="#2534a0"/>
+  <path d="M150 552h340l58 68H92l58-68z" fill="#d4dbea"/>
+  <path d="M186 578h268" stroke="#ffffff" stroke-width="12" stroke-linecap="round" opacity="0.75"/>
+  <path d="M510 160l28 310" stroke="#b61722" stroke-width="15" stroke-linecap="round"/>
+  <circle cx="391" cy="248" r="48" fill="#ffffff" opacity="0.95"/>
+</svg>

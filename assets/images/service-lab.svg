@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">Laptop repair lab</title>
+  <desc id="desc">A clean laptop repair workstation with tools and a diagnostic display.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1a237e"/>
+      <stop offset="1" stop-color="#090d31"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect x="0" y="640" width="1600" height="260" fill="#f8f9fa"/>
+  <rect x="342" y="236" width="520" height="330" rx="24" fill="#111735"/>
+  <rect x="374" y="270" width="456" height="250" rx="8" fill="#2534a0"/>
+  <path d="M312 566h580l78 70H234l78-70z" fill="#dfe5ef"/>
+  <path d="M998 354h220" stroke="#ffffff" stroke-width="28" stroke-linecap="round" opacity="0.85"/>
+  <path d="M998 426h318" stroke="#ffffff" stroke-width="28" stroke-linecap="round" opacity="0.5"/>
+  <path d="M998 498h174" stroke="#b61722" stroke-width="28" stroke-linecap="round"/>
+  <circle cx="724" cy="362" r="58" fill="#b61722"/>
+  <circle cx="724" cy="362" r="24" fill="#ffffff"/>
+  <rect x="1096" y="630" width="300" height="34" rx="17" fill="#b61722"/>
+  <rect x="1000" y="698" width="220" height="28" rx="14" fill="#1a237e"/>
+  <rect x="1255" y="697" width="142" height="28" rx="14" fill="#1a237e"/>
+</svg>
